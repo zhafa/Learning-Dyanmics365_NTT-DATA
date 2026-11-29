@@ -36,5 +36,6 @@ permissionset 50200 EquipmentAdmin_ZH
         page PostedLoanCard_ZH = X,
         page PostedLoanSubform_ZH = X,
         codeunit LoanArchive_ZH = X,
-        report OverdueLoans_ZH = X;
+        report OverdueLoans_ZH = X,
+        page LoanHistory_ZH = X;
 }

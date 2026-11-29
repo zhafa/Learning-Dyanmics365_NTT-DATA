@@ -37,4 +37,22 @@ page 50201 EquipmentCard_ZH
             }
         }
     }
+    actions
+    {
+        area(Navigation)
+        {
+            action(LoanHistory)
+            {
+                Caption = 'Loan History';
+                ToolTip = 'View the loan history for the selected item.';
+                Image = History;
+                RunObject = page LoanHistory_ZH;
+                RunPageLink = EquipmentCode = field("Code");
+            }
+        }
+        area(promoted)
+        {
+            actionref(LoanHistory_Promoted; LoanHistory){}
+        }
+    }
 }
