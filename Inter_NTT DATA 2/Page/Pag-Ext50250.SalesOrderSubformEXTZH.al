@@ -19,6 +19,8 @@ pageextension 50250 SalesOrderSubformEXT_ZH extends "Sales Order Subform"
         }
     }
 
+    //misalnya kode baru
+
     actions
     {
 
