@@ -3,4 +3,4 @@
 *.app
 .vscode/launch.json
 app.json
-*code-workspace
+*.code-workspace
