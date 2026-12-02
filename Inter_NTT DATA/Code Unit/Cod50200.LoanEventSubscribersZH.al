@@ -26,7 +26,7 @@ codeunit 50200 LoanEventSubscribers_ZH
     // Case 2: Employee tidak boleh dihapus selama masih punya pinjaman aktif secara hard code
     [EventSubscriber(ObjectType::Table, Database::Employee, 'OnBeforeDeleteEvent', '',false, false)]
     local procedure BlockEmployeeDeleteWithActiveLoan (Var Rec: Record Employee; RunTrigger: Boolean)
-    var
+    varw
         LoanHeader: Record LoanHeader_ZH;
         ActiveLoanErr: Label 'Employee %1 cannot be deleted because there are loans that have not been returned.';
     begin
