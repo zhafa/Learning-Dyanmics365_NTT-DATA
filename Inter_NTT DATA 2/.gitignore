@@ -1,0 +1,10 @@
+.alpackages/
+.snapshots/
+.alcache/
+*.app
+**/.vscode/launch.json
+*.code-workspace
+app.json
+.env
+.env.*
+!.env.example
