@@ -58,7 +58,6 @@ codeunit 50251 BlanketSalesOrderSubs_ZH
         SalesLine.TestField("Shipment Date");
         ReservMgt.SetReservSource(SalesLine);
         ReservMgt.AutoReserve(FullAutoReservation, '', SalesLine."Shipment Date", QtyToReserve, QtyToReserveBase);
-        Message('Additional Quantity: %1', QtyToReserve); // janlup di hapus rel
 
         SalesLine.Find();
         if not FullAutoReservation then begin
